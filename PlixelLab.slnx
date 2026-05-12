@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="PlixelLab.csproj" Id="d21f7658-db71-4d3f-8929-1f5b75979e2f">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>
